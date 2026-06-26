@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-surface: #10141a;
+    --color-surface-dim: #10141a;
+    --color-surface-bright: #353940;
+    --color-surface-container-lowest: #0a0e14;
+    --color-surface-container-low: #181c22;
+    --color-surface-container: #1c2026;
+    --color-surface-container-high: #262a31;
+    --color-surface-container-highest: #31353c;
+    --color-on-surface: #dfe2eb;
+    --color-on-surface-variant: #bac9cc;
+    --color-inverse-surface: #dfe2eb;
+    --color-inverse-on-surface: #2d3137;
+    --color-outline: #849396;
+    --color-outline-variant: #3b494c;
+    --color-surface-tint: #00daf3;
+
+    --color-primary: #c3f5ff;
+    --color-on-primary: #00363d;
+    --color-primary-container: #00e5ff;
+    --color-on-primary-container: #00626e;
+    --color-inverse-primary: #006875;
+
+    --color-secondary: #fff9ef;
+    --color-on-secondary: #3a3000;
+    --color-secondary-container: #ffdb3c;
+    --color-on-secondary-container: #725f00;
+
+    --color-tertiary: #abffcb;
+    --color-on-tertiary: #003920;
+    --color-tertiary-container: #00ee98;
+    --color-on-tertiary-container: #00673f;
+
+    --color-error: #ffb4ab;
+    --color-on-error: #690005;
+    --color-error-container: #93000a;
+    --color-on-error-container: #ffdad6;
+
+    --color-background: #10141a;
+    --color-on-background: #dfe2eb;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+  }
+}
+
+@layer components {
+  .glass-card {
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(40px) saturate(150%);
+    background: rgba(28, 32, 38, 0.4);
+  }
+
+  .glass-overlay {
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(60px) saturate(150%);
+    background: rgba(38, 42, 49, 0.6);
+  }
+
+  .glass-input {
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.2);
+    padding: 12px 16px;
+    color: var(--color-on-surface);
+    outline: none;
+    transition: all 0.2s ease;
+  }
+
+  .glass-input::placeholder {
+    color: rgba(223, 226, 235, 0.5);
+  }
+
+  .glass-button-primary {
+    border-radius: 16px;
+    border: 1px solid rgba(195, 245, 255, 0.2);
+    background: linear-gradient(to right,
+        rgba(195, 245, 255, 0.3),
+        rgba(0, 229, 255, 0.3));
+    padding: 12px 24px;
+    font-weight: 600;
+    color: var(--color-primary);
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.1);
+    transition: all 0.2s ease;
+    backdrop-filter: blur(20px);
+    cursor: pointer;
+  }
+
+  .glass-button-primary:hover {
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.2);
+  }
+
+  .glass-button-secondary {
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 12px 24px;
+    font-weight: 600;
+    color: var(--color-on-surface);
+    transition: all 0.2s ease;
+    backdrop-filter: blur(20px);
+    cursor: pointer;
+  }
+
+  .glass-button-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
